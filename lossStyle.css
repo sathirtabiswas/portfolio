@@ -1,0 +1,191 @@
+/* Custom CSS for Sathita Biswas Portfolio */
+
+/* General Styles */
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+/* Navigation */
+nav {
+    transition: background-color 0.3s ease;
+}
+
+nav.scrolled {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+nav button {
+    font-weight: 500;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav button:hover {
+    color: #a78bfa;
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+#home {
+    background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+}
+
+#home h1 {
+    font-size: 4rem;
+    line-height: 1.2;
+}
+
+#home p {
+    font-size: 1.25rem;
+    color: #d1d5db;
+}
+
+#home img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#home img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* About Section */
+#about {
+    background: linear-gradient(135deg, #2a2a40, #1e1e2f);
+}
+
+#about p {
+    font-size: 1.125rem;
+    color: #d1d5db;
+}
+
+/* Skills Section */
+#skills {
+    background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+}
+
+.skill-bar {
+    width: var(--skill-level);
+    transition: width 0.5s ease;
+}
+
+/* Education Section */
+#education {
+    background: linear-gradient(135deg, #2a2a40, #1e1e2f);
+}
+
+#education .animate-on-scroll {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#education .animate-on-scroll:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Projects Section */
+#projects {
+    background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+}
+
+#projects .animate-on-scroll {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#projects .animate-on-scroll:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Contact Section */
+#contact {
+    background: linear-gradient(135deg, #2a2a40, #1e1e2f);
+}
+
+#contact input,
+#contact textarea {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    border-color: #a78bfa;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+#contact button {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+#contact button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.animate-on-scroll.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #home h1 {
+        font-size: 3rem;
+    }
+
+    #home p {
+        font-size: 1rem;
+    }
+
+    nav button {
+        font-size: 0.875rem;
+    }
+
+    #skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    #home h1 {
+        font-size: 2.5rem;
+    }
+
+    #home p {
+        font-size: 0.875rem;
+    }
+
+    nav button {
+        font-size: 0.75rem;
+    }
+
+    #skills-grid {
+        grid-template-columns: 1fr;
+    }
+}

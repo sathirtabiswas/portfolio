@@ -1,0 +1,93 @@
+:root {
+    --primary: #ff6b6b;
+    --secondary: #4ecdc4;
+    --accent: #ffe66d;
+    --dark: #2d3436;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Animated Navigation */
+.bg-gradient-nav {
+    background: linear-gradient(45deg, var(--dark), var(--primary));
+}
+
+.hover-underline {
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.hover-underline::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--accent);
+    transition: width 0.3s ease;
+}
+
+.hover-underline:hover::after {
+    width: 100%;
+}
+
+/* Hero Section */
+.logo-main {
+    font-size: 4rem;
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: text-glowing 2s ease-in-out infinite alternate;
+}
+.about-text{
+    color:brown;
+    background-color:cornsilk;
+}
+.section-title{
+    color:rgb(221, 0, 0);
+    box-shadow: 0 10px 30px rgba(220, 16, 16, 0.893);
+}
+.profile-img{
+    
+}
+
+/* Skills Animation */
+.skill-item {
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Project Cards */
+.project-card {
+    perspective: 1000px;
+    transition: transform 0.6s;
+}
+
+.project-card:hover {
+    transform: rotateY(10deg) rotateX(10deg);
+}
+.hover-card:hover{
+    background-color: #2d3436;
+}
+footer{
+    background-color: #2d3436;
+    justify-content: center;
+    color: azure;
+}
+
+@keyframes text-glowing {
+    0% { text-shadow: 0 0 10px var(--primary); }
+    100% { text-shadow: 0 0 20px var(--secondary); }
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sathita Biswas - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="lossStyle.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-gray-900 via-purple-900 to-violet-900 text-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-black/30 backdrop-blur-sm z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
+                    SB
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <button onclick="scrollToSection('home')" class="hover:text-purple-400 transition-colors duration-300">Home</button>
+                    <button onclick="scrollToSection('about')" class="hover:text-purple-400 transition-colors duration-300">About</button>
+                    <button onclick="scrollToSection('skills')" class="hover:text-purple-400 transition-colors duration-300">Skills</button>
+                    <button onclick="scrollToSection('education')" class="hover:text-purple-400 transition-colors duration-300">Education</button>
+                    <button onclick="scrollToSection('projects')" class="hover:text-purple-400 transition-colors duration-300">Projects</button>
+                    <button onclick="scrollToSection('contact')" class="hover:text-purple-400 transition-colors duration-300">Contact</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 animate-on-scroll">
+                <h1 class="text-5xl md:text-7xl font-bold mb-4">
+                    Hi, I'm 
+                    <span class="bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
+                        Sathita Biswas
+                    </span>
+                </h1>
+                <p class="text-xl mb-8">Aspiring Software Engineer | CSE Student</p>
+                <div class="flex space-x-4">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400">
+                        <i data-lucide="github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-12 md:mt-0 animate-on-scroll">
+                <img
+                    src="Mypic2.jpg"
+                    alt="Profile"
+                    class="rounded-full w-64 h-64 object-cover mx-auto border-4 border-purple-400 hover:scale-105 transition-transform duration-300"
+                />
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-black/20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center">
+                <i data-lucide="user" class="inline-block mr-2"></i> About Me
+            </h2>
+            <div class="animate-on-scroll">
+                <p class="text-lg leading-relaxed max-w-3xl mx-auto">
+                    I am currently pursuing my BSc in Computer Science and Engineering at Premier University, Chittagong. 
+                    Currently in my 3rd semester, I am passionate about software development and constantly working to improve 
+                    my skills. My goal is to become a proficient software engineer and contribute to innovative solutions 
+                    that make a difference.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center">
+                <i data-lucide="code" class="inline-block mr-2"></i> Skills
+            </h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6" id="skills-grid">
+                <!-- Skills will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-black/20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center">
+                <i data-lucide="graduation-cap" class="inline-block mr-2"></i> Education
+            </h2>
+            <div class="max-w-3xl mx-auto">
+                <div class="animate-on-scroll bg-white/10 rounded-lg p-6 mb-6 hover:bg-white/20 transition-colors duration-300">
+                    <h3 class="text-2xl font-semibold mb-2">BSc in Computer Science and Engineering</h3>
+                    <p class="text-purple-400">Premier University, Chittagong</p>
+                    <p>2022 - Present</p>
+                    <p>Current CGPA: 3.75</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center">
+                <i data-lucide="briefcase" class="inline-block mr-2"></i> Projects
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
+                <!-- Projects will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-black/20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center">
+                <i data-lucide="mail" class="inline-block mr-2"></i> Contact Me
+            </h2>
+            <div class="max-w-xl mx-auto animate-on-scroll">
+                <form id="contact-form" class="space-y-6">
+                    <div>
+                        <input
+                            type="text"
+                            placeholder="Your Name"
+                            class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 focus:border-purple-400 focus:outline-none transition-colors duration-300"
+                            required
+                        />
+                    </div>
+                    <div>
+                        <input
+                            type="email"
+                            placeholder="Your Email"
+                            class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 focus:border-purple-400 focus:outline-none transition-colors duration-300"
+                            required
+                        />
+                    </div>
+                    <div>
+                        <textarea
+                            placeholder="Your Message"
+                            rows="5"
+                            class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 focus:border-purple-400 focus:outline-none transition-colors duration-300"
+                            required
+                        ></textarea>
+                    </div>
+                    <button
+                        type="submit"
+                        class="w-full bg-gradient-to-r from-purple-400 to-pink-600 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity duration-300"
+                    >
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
